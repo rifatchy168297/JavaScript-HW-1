@@ -1,0 +1,10 @@
+.lightBtn{
+    position: absolute;
+    top: 50px;
+    right: 300px;
+}
+.bulb{
+    width: 50%;
+    display: block;
+    margin:100px auto;
+}
